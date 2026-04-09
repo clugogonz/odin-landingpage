@@ -1,2 +1,2 @@
 # odin-landingpage
-The Odin Project Foundations Course CSS final project. 
+The final project of the Flexbox section of the Odin Project's Foundations Course. 
