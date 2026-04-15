@@ -12,10 +12,25 @@ ul {
     display: flex;
     flex-flow: row;
     gap: 2em;
+    font-weight: lighter;
 }
 
 a {
     text-decoration: none;
+    color: inherit;
+}
+
+button{
+    background-color: #3882F6;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 30px;
+    padding-left: 30px;
+    border: none;
+    margin-top: 10px;
 }
 
 .hero, .navbar {
@@ -33,8 +48,30 @@ a {
     justify-content: space-around;
     align-items: center;
 }
+.hero{
+    padding-top: 3em;
+    padding-bottom: 3em;
+}
+
+.hero-text{
+    max-width: 50%;
+    
+}
 
 .logo {
     font-size: 24px;
     font-weight: bold;
+}
+
+#hero-primary{
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+
+}
+
+#hero-secondary{
+    font-size: 18px;
+    color: #F9FAF8;
+
 }
