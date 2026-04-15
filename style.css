@@ -1,3 +1,40 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
 body {
-    font: "Roboto";
+    font-family: "Roboto";
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-flow: row;
+    gap: 2em;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero, .navbar {
+    background-color: #1F2937;
+    color: white;
+}
+
+.navbar {
+    padding: 1em;
+}
+
+.hero, .navbar-wrapper{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
 }
