@@ -5,6 +5,7 @@
 
 body {
     font-family: "Roboto";
+  
 }
 
 ul {
@@ -38,20 +39,23 @@ button{
     color: white;
 }
 
-.navbar {
-    padding: 1em;
+.navbar, .section, .hero {
+    padding-left: 5em;
+    padding-right: 5em;
+}
+
+.hero, .section {
+    padding-top: 3em;
+    padding-bottom: 3em;
 }
 
 .hero, .navbar-wrapper{
     display: flex;
     flex-flow: row;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
-.hero{
-    padding-top: 3em;
-    padding-bottom: 3em;
-}
+
 
 .hero-text{
     max-width: 50%;
@@ -61,6 +65,39 @@ button{
 .logo {
     font-size: 24px;
     font-weight: bold;
+}
+
+.section {
+    display: flex;
+    flex-flow:column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-wrapper {
+    display:flex;
+    flex-flow:row;
+    justify-content: space-between;
+    gap: 3em;
+}
+
+.card {
+    display: flex;
+    flex-flow: column;
+    gap: 8px;
+    width: 150px;
+    text-align: center;
+    color: grey;
+}
+
+
+.illustration {
+    height: 150px;
+    width: 150px;
+    border: #3882F6;
+    border-width: 3px;
+    border-radius: 10px;
+    border-style: solid;
 }
 
 #hero-primary{
@@ -74,4 +111,23 @@ button{
     font-size: 18px;
     color: #F9FAF8;
 
+}
+
+#info-header{
+    margin-bottom: 2em;
+}
+
+#testimonial{ 
+    background-color: #E5E7EB;
+}
+
+#quote{
+    font-style: italic;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+#customer{
+    align-self: self-end;
+    font-weight: bold;
 }
